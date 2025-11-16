@@ -1,0 +1,195 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2025-11-16">
+    <creator>NetworkX 3.5</creator>
+  </meta>
+  <graph defaultedgetype="undirected" mode="static" name="">
+    <attributes mode="static" class="node">
+      <attribute id="0" title="node_type" type="string" />
+      <attribute id="1" title="social_graph" type="boolean" />
+    </attributes>
+    <nodes>
+      <node id="Cohort C" label="Cohort C">
+        <attvalues>
+          <attvalue for="0" value="cohort" />
+        </attvalues>
+      </node>
+      <node id="Social Graph" label="Social Graph">
+        <attvalues>
+          <attvalue for="0" value="course" />
+        </attvalues>
+      </node>
+      <node id="Ama" label="Ama">
+        <attvalues>
+          <attvalue for="0" value="student" />
+          <attvalue for="1" value="true" />
+        </attvalues>
+      </node>
+      <node id="Kwame" label="Kwame">
+        <attvalues>
+          <attvalue for="0" value="student" />
+          <attvalue for="1" value="true" />
+        </attvalues>
+      </node>
+      <node id="Kojo" label="Kojo">
+        <attvalues>
+          <attvalue for="0" value="student" />
+          <attvalue for="1" value="true" />
+        </attvalues>
+      </node>
+      <node id="Akosua" label="Akosua">
+        <attvalues>
+          <attvalue for="0" value="student" />
+          <attvalue for="1" value="true" />
+        </attvalues>
+      </node>
+      <node id="Yaw" label="Yaw">
+        <attvalues>
+          <attvalue for="0" value="student" />
+          <attvalue for="1" value="true" />
+        </attvalues>
+      </node>
+      <node id="Esi" label="Esi">
+        <attvalues>
+          <attvalue for="0" value="student" />
+          <attvalue for="1" value="true" />
+        </attvalues>
+      </node>
+      <node id="Kofi" label="Kofi">
+        <attvalues>
+          <attvalue for="0" value="student" />
+          <attvalue for="1" value="true" />
+        </attvalues>
+      </node>
+      <node id="Adwoa" label="Adwoa">
+        <attvalues>
+          <attvalue for="0" value="student" />
+          <attvalue for="1" value="true" />
+        </attvalues>
+      </node>
+      <node id="Kwesi" label="Kwesi">
+        <attvalues>
+          <attvalue for="0" value="student" />
+          <attvalue for="1" value="true" />
+        </attvalues>
+      </node>
+      <node id="Abena" label="Abena">
+        <attvalues>
+          <attvalue for="0" value="student" />
+          <attvalue for="1" value="true" />
+        </attvalues>
+      </node>
+      <node id="Mensah" label="Mensah">
+        <attvalues>
+          <attvalue for="0" value="student" />
+          <attvalue for="1" value="true" />
+        </attvalues>
+      </node>
+      <node id="Afua" label="Afua">
+        <attvalues>
+          <attvalue for="0" value="student" />
+          <attvalue for="1" value="true" />
+        </attvalues>
+      </node>
+      <node id="Selorm" label="Selorm">
+        <attvalues>
+          <attvalue for="0" value="student" />
+          <attvalue for="1" value="true" />
+        </attvalues>
+      </node>
+      <node id="Naana" label="Naana">
+        <attvalues>
+          <attvalue for="0" value="student" />
+          <attvalue for="1" value="true" />
+        </attvalues>
+      </node>
+      <node id="Daniel" label="Daniel">
+        <attvalues>
+          <attvalue for="0" value="student" />
+          <attvalue for="1" value="true" />
+        </attvalues>
+      </node>
+      <node id="Linda" label="Linda">
+        <attvalues>
+          <attvalue for="0" value="student" />
+          <attvalue for="1" value="false" />
+        </attvalues>
+      </node>
+      <node id="Joseph" label="Joseph">
+        <attvalues>
+          <attvalue for="0" value="student" />
+          <attvalue for="1" value="false" />
+        </attvalues>
+      </node>
+      <node id="Miriam" label="Miriam">
+        <attvalues>
+          <attvalue for="0" value="student" />
+          <attvalue for="1" value="false" />
+        </attvalues>
+      </node>
+      <node id="Peter" label="Peter">
+        <attvalues>
+          <attvalue for="0" value="student" />
+          <attvalue for="1" value="false" />
+        </attvalues>
+      </node>
+      <node id="Sandra" label="Sandra">
+        <attvalues>
+          <attvalue for="0" value="student" />
+          <attvalue for="1" value="false" />
+        </attvalues>
+      </node>
+      <node id="Felix" label="Felix">
+        <attvalues>
+          <attvalue for="0" value="student" />
+          <attvalue for="1" value="false" />
+        </attvalues>
+      </node>
+      <node id="Nadia" label="Nadia">
+        <attvalues>
+          <attvalue for="0" value="student" />
+          <attvalue for="1" value="false" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="Cohort C" target="Ama" id="0" />
+      <edge source="Cohort C" target="Kwame" id="1" />
+      <edge source="Cohort C" target="Kojo" id="2" />
+      <edge source="Cohort C" target="Akosua" id="3" />
+      <edge source="Cohort C" target="Yaw" id="4" />
+      <edge source="Cohort C" target="Esi" id="5" />
+      <edge source="Cohort C" target="Kofi" id="6" />
+      <edge source="Cohort C" target="Adwoa" id="7" />
+      <edge source="Cohort C" target="Kwesi" id="8" />
+      <edge source="Cohort C" target="Abena" id="9" />
+      <edge source="Cohort C" target="Mensah" id="10" />
+      <edge source="Cohort C" target="Afua" id="11" />
+      <edge source="Cohort C" target="Selorm" id="12" />
+      <edge source="Cohort C" target="Naana" id="13" />
+      <edge source="Cohort C" target="Daniel" id="14" />
+      <edge source="Cohort C" target="Linda" id="15" />
+      <edge source="Cohort C" target="Joseph" id="16" />
+      <edge source="Cohort C" target="Miriam" id="17" />
+      <edge source="Cohort C" target="Peter" id="18" />
+      <edge source="Cohort C" target="Sandra" id="19" />
+      <edge source="Cohort C" target="Felix" id="20" />
+      <edge source="Cohort C" target="Nadia" id="21" />
+      <edge source="Social Graph" target="Abena" id="22" />
+      <edge source="Social Graph" target="Adwoa" id="23" />
+      <edge source="Social Graph" target="Mensah" id="24" />
+      <edge source="Social Graph" target="Ama" id="25" />
+      <edge source="Social Graph" target="Selorm" id="26" />
+      <edge source="Social Graph" target="Kwesi" id="27" />
+      <edge source="Social Graph" target="Yaw" id="28" />
+      <edge source="Social Graph" target="Naana" id="29" />
+      <edge source="Social Graph" target="Akosua" id="30" />
+      <edge source="Social Graph" target="Kwame" id="31" />
+      <edge source="Social Graph" target="Afua" id="32" />
+      <edge source="Social Graph" target="Kojo" id="33" />
+      <edge source="Social Graph" target="Kofi" id="34" />
+      <edge source="Social Graph" target="Esi" id="35" />
+      <edge source="Social Graph" target="Daniel" id="36" />
+    </edges>
+  </graph>
+</gexf>
